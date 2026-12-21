@@ -17,6 +17,18 @@ jobs:
       - run: python -m pytest -q
       - run: python -m yapital evaluate
       - run: docker build -t yapital-example .
+      - name: Verify the read-only container and fixture API
+        shell: bash
+        run: |
+          docker run -d --name walkthrough --read-only --tmpfs /tmp:rw,nosuid,size=32m \
+            -p 127.0.0.1:8000:8000 yapital-example
+          trap 'docker logs walkthrough && docker rm -f walkthrough' EXIT
+          test "$(docker exec walkthrough id -u)" = 10001
+          curl --retry 8 --retry-all-errors --retry-delay 1 --max-time 10 -fsS \
+            http://127.0.0.1:8000/health | jq -e '.ok == true'
+          curl -fsS --max-time 15 http://127.0.0.1:8000/demo | \
+            jq -e '.mode == "simulated" and (.drafts | length) == 3'
+          curl -fsS --max-time 15 http://127.0.0.1:8000/evaluation | jq -e '.hits == 4'
   semantic:
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest

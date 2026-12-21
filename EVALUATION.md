@@ -15,6 +15,8 @@ Run `python -m yapital evaluate`. Each question competes against the same five s
 
 **Observed in replay** — 4/4 top matches. The [fixture](yapital/data/vectors.json) contains 384-dimensional unit vectors computed with the pinned MiniLM tokenizer and weights using a NumPy forward pass, mean pooling and normalization. Components are rounded to seven decimal places. Replay uses a dot product and rejects unknown text. These four related checks do not estimate general retrieval accuracy.
 
+**Observed with native retrieval**. [GitHub Actions](https://github.com/Anna-akm-code/yapital-portfolio/actions/runs/50864770700) ran the same four queries on a fresh Python 3.12 CPU environment with Sentence Transformers 6.3.0 and FAISS 1.16.1. All four expected passages ranked first. Scores agreed with replay to four decimal places. All 18 tests passed, including the native ranking check.
+
 **Native reproduction** — follow the [installation steps](README.md) and run `python -m yapital evaluate --native` followed by `python -m pytest -q`. This replaces the frozen vectors and Python scoring with Sentence Transformers and FAISS. The test compares each score within 0.001 and requires all four top matches. Without the verified weights, that test skips.
 
 ## Historical paired experiment

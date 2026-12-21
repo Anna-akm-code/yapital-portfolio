@@ -24,7 +24,7 @@ This repository contains the shared retrieval code and an independently runnable
 
 | Experiment | Observed result | Scope |
 |---|---|---|
-| Current retrieval | **4/4** correct first matches | Two topics, two paraphrases, five passages. Replayed MiniLM vectors. |
+| Current retrieval | **4/4** correct first matches | Two topics, two paraphrases, five passages. Native MiniLM and FAISS verified against replay. |
 | Historical carousel comparison | **1/7 → 6/7** empirical slides fully covered | One paired audit. Retrieval and instructions changed together. |
 | Historical trade-off | **33.488 → 38.296 s** · **$0.01315 → $0.02107** | Elapsed time and estimated API cost per three-draft run. |
 
