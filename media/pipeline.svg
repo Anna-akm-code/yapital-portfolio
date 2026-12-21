@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="340" viewBox="0 0 1160 340" role="img" aria-labelledby="title">
+<title id="title">Yapital reference workflow, read clockwise from the top left</title>
+<rect width="1160" height="340" rx="20" fill="#211840"/>
+<g font-family="Arial, sans-serif">
+<g transform="translate(28 24)">
+<rect width="249" height="118" rx="12" fill="#e6deff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">01</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">Idea + references</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">Pasted text</text></g>
+<g transform="translate(313 24)">
+<rect width="249" height="118" rx="12" fill="#fff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">02</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">Split passages</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">75 words / 600 chars</text></g>
+<g transform="translate(598 24)">
+<rect width="249" height="118" rx="12" fill="#fff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">03</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">Sentence Transformers</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">MiniLM · 384 dimensions</text></g>
+<g transform="translate(883 24)">
+<rect width="249" height="118" rx="12" fill="#fff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">04</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">FAISS search</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">Top 3 · cosine ≥ 0.18</text></g>
+<g transform="translate(883 195)">
+<rect width="249" height="118" rx="12" fill="#fff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">05</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">Assemble context</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">Idea + selected passages</text></g>
+<g transform="translate(598 195)">
+<rect width="249" height="118" rx="12" fill="#fff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">06</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">OpenAI Responses</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">Drafts + claim review</text></g>
+<g transform="translate(313 195)">
+<rect width="249" height="118" rx="12" fill="#fff"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">07</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">Validate</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">Schema + exact quotes</text></g>
+<g transform="translate(28 195)">
+<rect width="249" height="118" rx="12" fill="#ffc2e4"/>
+<text x="17" y="30" fill="#5436b6" font-size="16" font-weight="bold">08</text>
+<text x="17" y="64" fill="#24194a" font-size="19" font-weight="bold">Review drafts</text>
+<text x="17" y="93" fill="#4a4264" font-size="16">Evidence beside each claim</text></g>
+<path stroke="#ff98cc" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M285 83h20l-7 -7m7 7l-7 7 M305 254h-20l7 -7m-7 7l7 7 M570 83h20l-7 -7m7 7l-7 7 M590 254h-20l7 -7m-7 7l7 7 M855 83h20l-7 -7m7 7l-7 7 M875 254h-20l7 -7m-7 7l7 7 M1008 153v30l-8 -8m8 8l8 -8"/>
+</g></svg>

@@ -1,0 +1,6 @@
+**
+!pyproject.toml
+!yapital/
+!yapital/**/*.py
+!yapital/data/*.json
+**/__pycache__/

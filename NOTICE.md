@@ -1,0 +1,8 @@
+# Attribution and distribution
+
+Original Yapital code, diagrams, branding, screenshots and video are provided for portfolio review. All rights reserved by the author. This repository includes no production bundle, model weights, downloaded library code or font files.
+
+- The research notes are original summaries with DOIs. The metadata example contains bibliographic facts from [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-metadata-license-information/). Publisher abstracts and full texts are excluded. The optional collector saves responses locally. Check each publisher’s terms before sharing downloaded material.
+- The [MiniLM model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) identifies Apache-2.0. The distributed vectors were computed from original synthetic examples. The optional downloader retrieves pinned files separately.
+- The screenshots and video show rendered text in Outfit and Josefin Sans. The [SIL Open Font License FAQ](https://openfontlicense.org/ofl-faq/) covers use in artwork. The product mark belongs to Yapital.
+- Dependencies are installed separately. See the upstream licenses for [OpenAI Python](https://github.com/openai/openai-python/blob/main/LICENSE) and [Sentence Transformers](https://github.com/huggingface/sentence-transformers/blob/main/LICENSE) (Apache-2.0), [FAISS](https://github.com/facebookresearch/faiss/blob/main/LICENSE), [FastAPI](https://github.com/fastapi/fastapi/blob/master/LICENSE) and [Pydantic](https://github.com/pydantic/pydantic/blob/main/LICENSE) (MIT). Consult the respective packages for transitive dependencies and notices when redistributing environments or container images.
