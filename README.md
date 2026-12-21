@@ -6,7 +6,7 @@ Yapital helps writers and small teams turn a brief into three draft options for 
 
 | LinkedIn brief and three matching passages | Simulated draft and evidence review |
 |:---:|:---:|
-| [![Helsinki founder question and the three highest-ranked notes in V2 Studio](media/studio.png)](media/studio.png) | [![Simulated LinkedIn post and the passage supporting same-day workshop testing](media/review.png)](media/review.png) |
+| [![Helsinki founder question and the three highest-ranked notes in V2 Studio](https://raw.githubusercontent.com/Anna-akm-code/yapital-portfolio/0023c3300ef8edcefd0e7e1f216940aaa250715d/media/studio.png)](media/studio.png) | [![Simulated LinkedIn post and the passage supporting same-day workshop testing](https://raw.githubusercontent.com/Anna-akm-code/yapital-portfolio/0023c3300ef8edcefd0e7e1f216940aaa250715d/media/review.png)](media/review.png) |
 
 **What makes Helsinki attractive to startup founders?** The [demo and sources](media/DEMO.md) show how one team could revise a school workshop and test the change that same day. The walkthrough uses precomputed MiniLM embeddings and simulated writing and review responses.
 

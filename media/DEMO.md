@@ -6,7 +6,7 @@ Watch the question turn into a post about the time between two school workshops.
 
 https://github.com/user-attachments/assets/ab1d05df-330f-4622-85d6-be4f055776f2
 
-[Download the captioned MP4](https://github.com/Anna-akm-code/yapital-portfolio/raw/refs/heads/main/media/yapital.mp4) · [Try Yapital V2](https://yapitalv2.auruby.io/)
+[Download the captioned MP4](https://github.com/Anna-akm-code/yapital-portfolio/raw/0023c3300ef8edcefd0e7e1f216940aaa250715d/media/yapital.mp4) · [Try Yapital V2](https://yapitalv2.auruby.io/)
 
 ## Follow the workflow
 
