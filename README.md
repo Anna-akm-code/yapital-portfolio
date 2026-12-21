@@ -1,14 +1,14 @@
 # Yapital · Evidence-grounded writing
 
-**[Try Yapital V2](https://yapitalv2.auruby.io/)  ·  [Watch the 41-second demo](media/DEMO.md)  ·  [Explore the architecture](ARCHITECTURE.md)**
+**[Try Yapital V2](https://yapitalv2.auruby.io/)  ·  [Watch the 54-second demo](media/DEMO.md)  ·  [Explore the architecture](ARCHITECTURE.md)**
 
 Yapital helps writers and small teams turn a brief into three draft options for a chosen channel. Paste your research and preview the relevant passages. When a draft makes a factual claim, you can inspect the supporting words before deciding what to publish.
 
-| Studio selects the library policy from two references | Review connects “Three weeks” to the source |
+| LinkedIn brief and three matching passages | Simulated draft and evidence review |
 |:---:|:---:|
-| [![V2 Studio showing two pasted notes and one relevant passage](media/studio.png)](media/studio.png) | [![V2 draft with the supporting quote visible](media/review.png)](media/review.png) |
+| [![Helsinki founder question and the three highest-ranked notes in V2 Studio](media/studio.png)](media/studio.png) | [![Simulated LinkedIn post and the passage supporting same-day workshop testing](media/review.png)](media/review.png) |
 
-*Captured from the V2 interface in an isolated session with fictional notes, frozen embeddings and simulated model responses. [Demo transcript](media/DEMO.md).*
+**What makes Helsinki attractive to startup founders?** The [demo and sources](media/DEMO.md) show how one team could revise a school workshop and test the change that same day. The walkthrough uses precomputed MiniLM embeddings and simulated writing and review responses.
 
 ## What happens between paste and publish?
 
@@ -45,7 +45,7 @@ python -m yapital evaluate
 python -m pytest -q
 ```
 
-The demo sends both generic requests through the OpenAI SDK to an in-memory transport. Expect three simulated drafts linked to passage `p1`. Run `python -m yapital demo --case 1` to switch from library loans to astronomy.
+The separate CLI example sends both generic requests through the OpenAI SDK to an in-memory transport. Expect three simulated drafts linked to passage `p1`. Run `python -m yapital demo --case 1` to try the astronomy example.
 
 For new text, install the CPU retrieval stack and download the pinned encoder once.
 
@@ -53,7 +53,7 @@ For new text, install the CPU retrieval stack and download the pinned encoder on
 python -m pip install ".[semantic]"
 python -m yapital download
 python -m yapital evaluate --native
-python -m yapital preview --idea "When are borrowed titles due back at the branch?" --references examples/library.txt
+python -m yapital preview --idea "How does the space telescope observe distant galaxies?" --references examples/library.txt
 ```
 
 [Generation and validation](yapital/generation.py) · [Regression tests](tests/test_portfolio.py) · [Docker and deployment](DEPLOYMENT.md) · [CI](.github/workflows/ci.yml) · [Attribution](NOTICE.md)
