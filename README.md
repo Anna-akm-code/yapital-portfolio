@@ -1,6 +1,6 @@
 # Yapital · Evidence-grounded writing
 
-**[Try Yapital V2](https://yapitalv2.auruby.io/)  ·  [Watch the 41-second demo](media/yapital.mp4)  ·  [Explore the architecture](ARCHITECTURE.md)**
+**[Try Yapital V2](https://yapitalv2.auruby.io/)  ·  [Watch the 41-second demo](media/DEMO.md)  ·  [Explore the architecture](ARCHITECTURE.md)**
 
 Yapital helps writers and small teams turn a brief into three draft options for a chosen channel. Paste your research and preview the relevant passages. When a draft makes a factual claim, you can inspect the supporting words before deciding what to publish.
 

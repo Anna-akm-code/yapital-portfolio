@@ -1,6 +1,8 @@
 # Yapital V2 walkthrough
 
-[Watch the captioned MP4](yapital.mp4) · [Try the product](https://yapitalv2.auruby.io/)
+https://github.com/user-attachments/assets/db39636a-9b91-444b-8dc9-a5d992ca45e6
+
+[Download the captioned MP4](https://github.com/Anna-akm-code/yapital-portfolio/raw/refs/heads/main/media/yapital.mp4) · [Try the product](https://yapitalv2.auruby.io/)
 
 | Time | Action |
 |---|---|
